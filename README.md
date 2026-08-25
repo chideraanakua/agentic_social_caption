@@ -4,6 +4,7 @@ This application takes a YouTube video's transcript and turns it into engaging c
 
 ## Getting Started
 
+Required packages are in the requirements.txt file.
 Before running the project, create a `.env` file in the project root and add your API key.
 
 You can use either:
